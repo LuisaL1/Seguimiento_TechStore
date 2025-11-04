@@ -1,0 +1,5 @@
+En esta capa representa el acceso a los datos y se solucionan los siguientes antipatrones:
+
+Lack of separations of concerns (la lógica de acceso a datos está separada)
+Maneja el almacenamiento y recuperación de órdenes y hay una responsabilidad única (solo acceso a datos específicos
+como los de las órdenes y catálogos)

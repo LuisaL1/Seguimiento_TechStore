@@ -1,0 +1,8 @@
+Esta capa representa la lógica de negocio y se solucionan los siguientes patrones:
+God object: ahora cada servicio tiene una sola responsabilidad
+
+Shotgun Surgery (coordina todo en un solo lugar)
+Solo gestiona órdenes y coordina con otros servicios en la gestión de ordenes
+y ahora hay una comunicación clara entre OrderService e InventoryService
+
+También se soluciona el antipatrón Dead code, ya que se están utilizando las clases y de manera funcional

@@ -1,0 +1,7 @@
+En esta capa representa los modelos del sistema y se solucionan los siguientes
+antipatrones:
+primitive obsession: ahora usamos objetos en lugar de solo strings e integers
+representa un producto y una orden en el sistema
+
+También se soluciona el antipatrón Anemic domain model, con los comportamientos
+y validaciones que hay en la clase "Order"

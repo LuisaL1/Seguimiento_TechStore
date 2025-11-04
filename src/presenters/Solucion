@@ -1,0 +1,3 @@
+Esta capa representa las presentaciones o resultados del sistema y el antipatrón que soluciona es el de Lack of Separation of concerns,
+antes, InventoryManager tenía un println con la lógica de negocio, ahora InventoryPresenter
+solo muestra, no modifica los datos.
